@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | News homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    *{box-sizing: border-box;}
+
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  
+  background-color: hsl(36, 100%, 99%);
+  color: hsl(240, 100%, 5%);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 375px;
+  margin: 0 auto;
+  padding: .5rem;
+  width: 100%;
+}
+main{
+  
+  display: flex;
+  flex-direction: column;
+  
+  
+
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  
+}
+
+.nav {
+  display:none
+}
+
+.logo {
+  width: 40px;
+}
+
+
+.hero img {
+  display: block;
+  width: 100%;
+  margin-bottom: .75rem;
+  height: auto;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 2.2rem;
+  line-height: 1.1;
+  margin-bottom: .75rem;
+  max-width: 11ch;
+
+}
+
+p {
+  font-weight: 400;
+  color: hsl(236, 13%, 42%);
+  font-size:.80rem ;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  max-width: 37ch;
+}
+
+.hero button {
+  background-color:hsl(5, 85%, 63%) ;
+  border: none;
+  font-weight: 800;
+  font-size: .70rem;
+  letter-spacing: 2px;
+  padding: .5rem 1.5rem;
+  margin-bottom: 3rem;
+}
+.aside {
+  background-color:  hsl(240, 100%, 5%);
+  padding:  1rem;
+  margin-bottom: 3rem;
+  
+}
+h2 {
+  color:hsl(35, 77%, 62%) ;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+h3 {
+  color: white;
+}
+
+.aside p {
+  color:hsl(233, 8%, 79%) ;
+  font-size: .750rem;
+  max-width: 33ch;
+}
+
+aside article:not(:last-child) {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid hsl(236, 13%, 42%);
+}
+h2
+ {
+  margin: 0;
+}
+
+.article {
+  display: flex;
+  
+  gap: 1.2rem;
+  
+  
+}
+
+.article img {
+  height: 122px;
+  width: 90px;
+  display: block;
+  object-fit: cover;
+}
+.articles {
+  display: flex;
+  flex-direction: column;
+
+  align-items: self-start;
+  gap: 1.5rem;
+ 
+  
+  
+}
+
+.article p{
+  color: hsl(236, 13%, 42%);
+  max-width: 30ch;
+}
+
+  .articles .number {
+  font-weight: 700;
+  font-size: 1.7rem;
+ color:  hsl(5, 85%, 63%);
+ margin-top: 0;
+ margin-bottom: .5rem;
+}
+
+h4 {
+  font-weight: 800;
+  font-size: .97rem;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+
+.article > div {
+  flex: 1;
+}
+
+
+@media (min-width: 1024px) {
+    .container {
+    max-width: 1100px;
+    padding: 2rem;
+  }
+    main {
+    display: grid;
+    gap: 2rem;
+    }
+    
+    .hero-text {
+  grid-column: 2;
+
+    grid-template-columns: 2fr 1fr;
+
+  }
+
+  .hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+.hero picture {
+  grid-column: 1 / 3;
+}
+.hero h1 {
+  grid-column: 1;
+  max-width: 9ch;
+  margin: 0;
+}
+.hero-text {
+  grid-column: 2;
+  min-width: 35ch;
+}
+
+.hero-text p{
+
+  margin-top: 0;
+}
+
+.aside {
+  grid-column: 2;
+}
+
+  
+
+    .articles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column: 1 / 3;
+}
+      
+.article {
+    display: flex;
+    max-width: 32ch;
+}
+
+.nav {
+  display: flex;
+
+
+}
+
+
+.menu {
+  display: none;
+}
+
+.close {
+  display: none;
+}
+
+.nav ul {
+  display: flex;
+  gap: 2rem;
+   list-style: none;
+}
+
+.nav a {
+  text-decoration: none;
+  color:hsl(240, 100%, 5%) ;
+}
+
+.nav a:hover {
+  color: hsl(5, 85%, 63%);
+}
+.hero button:hover {
+  background-color: hsl(5, 85%, 63%);
+  cursor: pointer;
+  color: white;
+}
+.article h4:hover {
+  color: hsl(5, 85%, 63%);
+  cursor: pointer;
+}
+
+  
+  }
+
+  @media (max-width: 768px) {
+  .nav {
+    display: none;
+    
+    position: fixed;
+    top: 0;
+    right: 0;
+    background: white;
+    padding: 1.5rem;
+    height: 100vh;
+    width: 70%;
+  }
+
+
+  .close {
+  display: block;
+  margin-left: auto;
+  margin-bottom: 4rem;
+  cursor: pointer;
+}
+.nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.nav a {
+  text-decoration: none;
+  color: hsl(240, 100%, 5%);
+  font-weight: 700;
+}
+
+.nav.show {
+  display: block;
+
+}
+
+}
+
+
+  </style>
+
+
+</head>
+<body>
+
+<div class="container">
+
+
+<header class="header">
+    <img src="images/logo.svg" alt="logo" class="logo">
+  
+    <button class="menu" aria-label="open menu">
+
+      <img src="images/icon-menu.svg" alt="menu">
+    </button>
+      <nav class="nav">
+
+        <img src="images/icon-menu-close.svg" class="close icon">
+        <ul>
+    
+           <li><a href="#"> Home</a></li> 
+           <li><a href="#">New</a></li>
+           <li><a href="#">Popular</a></li>
+           <li><a href="#">Trending</a></li>
+           <li> <a href="#">Categories</a></li>
+        </ul>
+    </nav>
+  
+</header>
+<main>
+
+  <section class="hero">
+
+   <picture>
+  <source media="(min-width: 1024px)" srcset="images/image-web-3-desktop.jpg">
+  <img src="images/image-web-3-mobile.jpg" alt="image">
+</picture> 
+
+    <h1>The Bright Future of Web 3.0?</h1>
+  
+    <div class="hero-text">
+     <p> We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. 
+     But is it really fulfilling its promise?
+     </p>
+
+      <button type="button"> READ MORE</button>
+    </div>
+  </section>
+
+  <aside class="aside">
+     <h2> New </h2>
+    <article>
+     <h3> Hydrogen VS Electric Cars</h3>
+      <p >Will hydrogen-fueled cars ever catch up to EVs?</p>
+    </article>
+
+    <article>
+     <h3> The Downsides of AI Artistry</h3>
+      <p> What are the possible adverse effects of on-demand AI image generation?</p>
+    </article>
+
+     <article>
+       <h3>Is VC Funding Drying Up?</h3>
+       <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+
+      </article>
+  </aside>
+
+  <section class="articles">
+
+    <article class="article">
+      <img src="images/image-retro-pcs.jpg" alt="retro image">
+
+      <div>
+       <p class="number">01</p>
+      
+        <h4> Reviving Retro PCs</h4>
+         <p> What happens when old PCs are given modern upgrades?</p>
+      </div>
+  </article>
+
+  <article class="article">
+    <img src="images/image-top-laptops.jpg" alt="labtop image">
+    <div>
+
+     <p class="number">02</p>
+       <h4> Top 10 Laptops of 2022</h4>
+       <p> Our best picks for various needs and budgets.</p>
+
+    </div>
+  </article>
+
+  <article class="article">
+      <img src="images/image-gaming-growth.jpg" alt="growth image">
+
+      <div>
+
+
+        <p class="number"> 03</p>
+        <h4> The Growth of Gaming</h4>
+        <p>How the pandemic has sparked fresh opportunities.</p>
+      </div>
+
+  </article>
+
+  </section>
+ </main>
+
+</div>
+
+<script>
+  const menuBtn = document.querySelector('.menu');
+  const nav = document.querySelector('.nav');
+  const closeBtn = document.querySelector(".close");
+
+  
+
+  menuBtn.addEventListener("click", () => {
+  nav.classList.add("show");
+});
+closeBtn.addEventListener("click", () => {
+  nav.classList.remove("show");
+});
+
+</script>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Hanan Edwar</a>.
+  </footer>
+</body>
+</html>
